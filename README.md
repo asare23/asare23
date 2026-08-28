@@ -17,7 +17,7 @@
   [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/nanayaww01)   &nbsp; [<img src="https://img.icons8.com/color/48/000000/linkedin.png" width="3.5%"/>](https://www.linkedin.com/in/isaac-asare-5a72a9194/)  &nbsp; [<img src="https://img.icons8.com/fluent/48/000000/facebook-new.png" width="3.5%"/>](https://www.facebook.com/profile.php?id=100074690957231&mibextid=LQQJ4d )  &nbsp; [<img src="https://img.icons8.com/fluent/48/000000/instagram-new.png" width="3.5%"/>](https://www.instagram.com/kaysap.ny/)  &nbsp; <a href="mailto:isaacasare369@gmail.com"> <img src="https://img.icons8.com/fluent/48/000000/gmail.png" width="3.5%"/>
   
 ### Tech Stack
-I mostly work with **JavaScript**, specifically **Node.js** in the backend with **AWS** as the cloud. Recently, I have been tinkering with **Python**.
+I mostly work with **JavaScript**, specifically **Node.js** in the backend with **AWS** as the cloud. Oracle PL/SQL Specialist and Developer. Recently, I have been tinkering with **Python**.
  #### 👨🏻‍💻 Languages and Tools <br />
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![Nodejs](https://img.shields.io/badge/Node.js-43853D?logo=node.js&logoColor=white)
